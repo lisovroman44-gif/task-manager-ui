@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мои задачи · Task Manager</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><strong><i>✓</i> Task Manager</strong><button id="settings"><span id="dot"></span><span id="host">Подключить сервер</span> ⚙</button></header>
+<main>
+<section class="hero">
+  <div><h1>Мои задачи</h1><span id="summary">Подключите сервер для начала работы</span>
+  <progress aria-label="Выполнено" max="1" value="0"></progress></div>
+  <img src="./art.svg" alt="">
+</section>
+<form id="connect">
+<label for="url">Адрес сервера</label>
+<div class="row"><input id="url" value="localhost:8001" required spellcheck="false" autocapitalize="none"><button class="primary">Подключиться</button></div>
+</form>
+<p role="alert" hidden></p>
+<section id="board" hidden>
+<nav aria-label="Фильтр задач">
+<button data-tab="all">Все</button><button data-tab="open">Активные</button><button data-tab="done">Готовые</button>
+<button id="refresh" aria-label="Обновить список" title="Обновить список">↻</button>
+</nav>
+<form id="create">
+<div class="row"><input id="title" placeholder="Новая задача" aria-label="Название задачи" required pattern=".*\S.*"><button class="primary">＋ Добавить</button></div>
+<textarea id="description" rows="2" placeholder="Описание (необязательно)" aria-label="Описание"></textarea>
+</form>
+<ul></ul>
+<p id="empty"></p>
+</section>
+</main>
+<template>
+<li><input type="checkbox"><div><b></b><p></p></div>
+<button aria-label="Удалить задачу" title="Удалить задачу"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></svg></button></li>
+</template>
+</body>
+</html>

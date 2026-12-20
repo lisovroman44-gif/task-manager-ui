@@ -1,0 +1,15 @@
+<svg viewBox="0 0 260 175" xmlns="http://www.w3.org/2000/svg" stroke="#252659" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#c6caff" stroke="none" d="M26 101Q10 37 94 37T218 61Q262 141 173 154T26 101"/>
+<g transform="rotate(10 136 90)">
+<rect x="79" y="21" width="112" height="143" rx="12" fill="#5349dd"/>
+<rect x="73" y="17" width="112" height="143" rx="12" fill="#938aff"/>
+<rect x="83" y="28" width="92" height="122" rx="6" fill="#fff"/>
+<path fill="#ffca68" d="M106 37V18H119C119 1 139 1 139 18H152V37Z"/>
+<path d="M124 62h36m-36 27h30m-30 27h35" stroke="#8085b0" stroke-width="5"/>
+<path fill="#80e0bd" d="M95 54h16v16H95zM95 81h16v16H95z"/>
+<path fill="none" d="M95 108h16v16H95zM98 60l5 5 11-14M98 87l5 5 11-14"/>
+</g>
+<g transform="rotate(35 192 105)"><path fill="#ffcc65" d="M183 48h18v92l-9 20-9-20z"/><path fill="#ff9084" d="M183 62V50q9-10 18 0v12z"/><path d="M183 69h18m-9 0v70"/><path d="M183 140h18l-9 20z" fill="#fff3d7"/></g>
+<path fill="#ffcc65" d="M40 30q2 17 17 19-15 2-17 19-2-17-17-19 15-2 17-19zM225 106q2 12 12 14-10 2-12 14-2-12-12-14 10-2 12-14z"/>
+<path d="M35 112l11-3m-5 20 10-8M206 24l6-10m3 17 12-4" fill="none"/>
+</svg>

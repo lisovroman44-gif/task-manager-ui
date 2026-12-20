@@ -1,0 +1,13 @@
+{
+  "name": "task-manager-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test",
+    "check": "node --check src/app.js && node --check src/api.js && node --check build.js && node --check server.js && git diff --check HEAD",
+    "start": "node server.js"
+  }
+}
